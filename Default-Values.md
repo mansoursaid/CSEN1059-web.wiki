@@ -11,3 +11,7 @@ agent ->10
 open -> 0,
 inprogress -> 1,
 closed -> 2
+
+**urgencies**
+normal -> 0,
+urgent -> 1
