@@ -5,10 +5,13 @@ They are 'isAdmin', 'isAgent', 'isSupervisor'. All three middlewares allow the i
 
 You can use them in the Controllers as follows:
 
-class UsersController extends Controller{
+class UsersController extends Controller {
+
     public function __construct() {
+
      // This means that apply the middleware 'isAdmin' only on the show action.
      $this->middleware('isAdmin', ['only' => ['show']]);
+
     }
 }
 
