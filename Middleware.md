@@ -1,7 +1,7 @@
 Currently there are three middleware classes.
 
 They are 'isAdmin', 'isAgent', 'isSupervisor'. All three middlewares allow the incomming request to pass if the user is authenticated and with a type that is matching to the middleware name.
-==========
+
 
 You can use them in the Controllers as follows:
 
@@ -14,6 +14,5 @@ class UsersController extends Controller
     }
 
 }
-==========
 
 For more about middleware: https://laravel.com/docs/master/middleware
